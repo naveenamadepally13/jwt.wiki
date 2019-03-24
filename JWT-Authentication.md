@@ -50,11 +50,11 @@ The application has two components
 
 **1. Login**:
 
-This is the default page of the application. The page will display the list of all the customers added so far. Customers details are displayed in a grid. At the top of the page user will have a button to add new customer. Each row in grid will display basic information of each customer along with edit and delete button to update or delete customer's data. 
+This is the default page of the application. The page will ask user to enter email and password. Once user click on login button, in backend a token will be generated using JWT. User will be redirected to home page.
 
 **2. Home**: 
 
-From the landing page once user clicks on 'Add customer' button, this page will open up. The page contains a form for the user to fill the customer's information (First Name, Last Name, Email, Address, Phone number). Once user fills all the information and click on Add customer button, customer's data will be stored in mongoDB and user will be redirected to home page which will list all the customers along with the newly created customer.
+On home page user will have a feature to validate the token. Once user click on button, his details will be displayed.
 
 
 **Code:**
