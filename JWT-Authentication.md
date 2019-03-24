@@ -60,6 +60,8 @@ On home page user will have a feature to validate the token. Once user click on 
 
 ![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/output.jpeg)
 
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/output2.jpeg)
+
 **Code:**
 
 **User Service:**
