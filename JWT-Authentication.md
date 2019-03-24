@@ -97,7 +97,7 @@ This file has logic to verify the JWT token
 
 2. Implemented logic for generating the token
 
-3. Added UI for customer add form.
+3. Added UI for login page.
 
 4. Documentation
 
