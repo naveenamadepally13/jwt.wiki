@@ -52,10 +52,13 @@ The application has two components
 
 This is the default page of the application. The page will ask user to enter email and password. Once user click on login button, in backend a token will be generated using JWT. User will be redirected to home page.
 
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/input.jpeg)
+
 **2. Home**: 
 
 On home page user will have a feature to validate the token. Once user click on button, his details will be displayed.
 
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/output.jpeg)
 
 **Code:**
 
@@ -63,21 +66,37 @@ On home page user will have a feature to validate the token. Once user click on 
 
 We have implemented service for accessing Rest API.
 
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/service.png)
+
 **Index.js:**
 
 Configured Express in the file and created server on port 4000.
+
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/index.png)
 
 **User Route:**
 
 In this file we have added routes for accessing REST API.
 
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/route1.png)
+
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/route.png)
+
 **Login**
 
 This file contains the logic to generate token using JWT.
 
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/login_html.png)
+
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/login_ts.png)
+
 **Home**
 
 This file has logic to verify the JWT token
+
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/home_html.jpeg)
+
+![](https://github.com/naveenamadepally13/jwt/blob/master/Screenshots/home_ts.jpeg)
 
 **Contribution**
 
